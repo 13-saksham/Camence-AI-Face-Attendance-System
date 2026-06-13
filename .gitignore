@@ -1,0 +1,5 @@
+Training_Images/
+Camence_Security_Log.csv
+Camence_Biometric_Report_*.csv
+__pycache__/
+*.pyc
